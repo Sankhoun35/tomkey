@@ -77,19 +77,19 @@
 
         ARROW {
             bindings = <
-&none           &none           &kp UP_ARROW    &kp LC(UP_ARROW)    &kp PG_UP                                &none          &none     &none        &none     &none
-&none           &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW     &kp HOME       &kp END        &none      &none          &mkp MB1  &ST 2 LSHFT  &mkp MB2  &none
-&kp LEFT_SHIFT  &kp LCTRL       &kp LEFT_ALT    &kp LC(DOWN_ARROW)  &kp PAGE_DOWN  &none          &none      &none          &none     &none        &none     &none
-&none           &kp LEFT_WIN    &none           &kp TAB             &kp DEL        &kp SPACE      &kp ENTER  &kp BACKSPACE                                   &kp ESC
+&none           &none           &kp UP_ARROW    &kp LC(UP_ARROW)    &kp PG_UP                                &none          &mkp MB4  &mkp MB3     &mkp MB5      &none
+&none           &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW     &kp HOME       &kp END        &none      &none          &mkp MB1  &ST 2 LSHFT  &mkp MB2      &none
+&kp LEFT_SHIFT  &kp LCTRL       &kp LEFT_ALT    &kp LC(DOWN_ARROW)  &kp PAGE_DOWN  &none          &none      &none          &none     &none        &none         &none
+&none           &kp LEFT_WIN    &none           &kp TAB             &kp DEL        &kp SPACE      &kp ENTER  &kp BACKSPACE                                       &kp ESC
             >;
         };
 
         NUM {
             bindings = <
-&kp KP_SLASH             &kp KP_MINUS           &kp KP_NUMBER_7           &kp KP_NUMBER_8  &kp KP_NUMBER_9                                     &kp KP_NUMBER_7  &kp KP_NUMBER_8  &kp KP_NUMBER_9  &none  &kp PERCENT
-&mt LCTRL KP_ASTERISK    &kp KP_PLUS            &kp KP_NUMBER_4           &kp KP_NUMBER_5  &kp KP_NUMBER_6  &kp KP_SLASH      &kp KP_NUMLOCK   &kp KP_NUMBER_4  &kp KP_NUMBER_5  &kp KP_NUMBER_6  &none  &kp KP_MINUS
-&mt LEFT_SHIFT KP_EQUAL  &mt LCTRL KP_NUMBER_0  &mt LEFT_ALT KP_NUMBER_1  &kp KP_NUMBER_2  &kp KP_NUMBER_3  &kp KP_DOT        &kp KP_NUMBER_0  &kp KP_NUMBER_1  &kp KP_NUMBER_2  &kp KP_NUMBER_3  &none  &kp LS(0x87)
-&none                    &kp LEFT_ARROW         &kp RIGHT_ARROW           &kp TAB          &kp  DEL         &kp ENTER         &kp SPACE        &kp BSPC                                                   &kp ESC
+&kp KP_SLASH             &kp KP_MINUS           &kp N7              &kp N8          &kp N9                                        &kp LC(Z)  &kp LC(A)          &kp LC(Y)            &none             &kp PERCENT
+&kp KP_ASTERISK          &kp KP_PLUS            &kp N4              &kp N5          &kp N6          &kp KP_SLASH      &kp LC(W)   &kp LC(X)  &kp LC(C)          &kp LC(V)            &kp RGUI          &kp KP_MINUS
+&mt LEFT_SHIFT JP_EQUAL  &kp N0                 &kp N1              &kp N2          &kp N3          &kp DOT           &kp LA(F4)  &none      &kp PRINTSCREEN    &mt RIGHT_ALT COMMA  &mt RCTRL PERIOD  &mt RSHFT LS(0x87)
+&none                    &kp LEFT_ARROW         &kp RIGHT_ARROW     &kp TAB         &kp DEL         &kp ENTER         &kp SPACE   &kp BSPC                                &kp ESC
             >;
         };
 
@@ -104,19 +104,19 @@
 
         BT {
             bindings = <
-&kp LG(Q)      &kp LC(W)  &bt BT_CLR_ALL  &bt BT_PRV  &bt BT_NXT                    &none  &kp C_VOLUME_UP    &none  &none  &none
-&kp LG(LS(Z))  &none      &kp LC(C)       &bt BT_CLR  &none       &none      &none  &none  &kp C_MUTE         &none  &none  &none
-&kp LG(Z)      &kp LG(X)  &kp LG(C)       &kp LG(V)   &none       &none      &none  &none  &kp C_VOLUME_DOWN  &none  &none  &none
-&none          &none      &none           &none       &none       &none      &none  &none                                   &none
+&none   &none   &none   &bt BT_PRV  &bt BT_NXT                    &kp C_PREV          &kp C_PLAY_PAUSE     &kp C_NEXT       &none  &none
+&none   &none   &none   &bt BT_CLR  &none       &none      &none  &kp C_VOLUME_DOWN   &kp C_MUTE           &kp C_VOLUME_UP  &none  &none
+&none   &none   &none   &none       &none       &none      &none  &kp C_BRI_DN        &none                &kp C_BRI_UP     &none  &none
+&none   &none   &none   &none       &none       &none      &none  &none                                                            &none
             >;
         };
 
         SYMBOL {
             bindings = <
-&none      &kp LS(COMMA)      &kp LS(PERIOD)     &kp LS(N8)         &kp LS(N9)                                &kp LS(N7)     &kp LS(NUMBER_2)  &kp JP_PIPE       &kp LS(NUMBER_3)  &kp LS(N5)
-&none      &none              &none              &kp RIGHT_BRACKET  &kp BACKSLASH   &none          &none      &kp SEMICOLON  &kp SQT           &kp LEFT_BRACKET  &kp JP_AMPERSAND  &kp JP_TILDE
-&kp LSHFT  &kp LCTRL          &kp LALT           &kp JP_LBRACE      &kp JP_RBRACE   &none          &none      &kp JP_YEN     &kp LS(NUMBER_4)  &kp LS(NUMBER_1)  &kp LS(SLASH)     &kp JP_UNDERSCORE
-&none      &kp LGUI           &none              &kp TAB            &kp DEL         &kp SPACE      &kp ENTER  &kp BSPC                                                             &kp ESC
+&none      &kp LS(COMMA)      &kp LS(PERIOD)     &kp JP_LPAREN      &kp JP_RPAREN                                                      &kp JP_QUOTE   &kp JP_DQUOTE     &kp JP_PIPE       &kp LS(NUMBER_3)  &kp LS(N5)
+&none      &none              &none              &kp JP_LBRACKET    &kp JP_RBRACKET     &kp PRINTSCREEN          &kp JP_BACKQUOTE      &kp SEMICOLON  &kp SQT           &kp JP_AT         &kp JP_AMPERSAND  &kp JP_TILDE
+&kp LSHFT  &kp LCTRL          &kp LALT           &kp JP_LBRACE      &kp JP_RBRACE       &none                    &kp JP_CARET          &kp JP_YEN     &kp LS(NUMBER_4)  &kp LS(NUMBER_1)  &kp LS(SLASH)     &kp JP_UNDERSCORE
+&none      &kp LGUI           &none              &kp TAB            &kp DEL             &kp SPACE                &kp ENTER             &kp BSPC                                                             &kp ESC
             >;
         };
     };
