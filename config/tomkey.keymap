@@ -113,10 +113,10 @@
 
         SYMBOL {
             bindings = <
-&none      &none      &none     &kp LS(N8)         &kp LS(N9)                                &kp LS(N7)     &kp LS(NUMBER_2)  &kp JP_PIPE       &kp LS(NUMBER_3)  &kp LS(N5)
-&none      &none      &none     &kp RIGHT_BRACKET  &kp BACKSLASH   &none          &none      &kp SEMICOLON  &kp SQT           &kp LEFT_BRACKET  &kp JP_AMPERSAND  &kp JP_TILDE
-&kp LSHFT  &kp LCTRL  &kp LALT  &kp LS(COMMA)      &kp LS(PERIOD)  &none          &none      &kp JP_YEN     &kp LS(NUMBER_4)  &kp LS(NUMBER_1)  &kp LS(SLASH)     &kp JP_UNDERSCORE
-&none      &kp LGUI   &none     &kp TAB            &kp DEL         &kp SPACE      &kp ENTER  &kp BSPC                                                             &kp ESC
+&none      &kp LS(COMMA)      &kp LS(PERIOD)     &kp LS(N8)         &kp LS(N9)                                &kp LS(N7)     &kp LS(NUMBER_2)  &kp JP_PIPE       &kp LS(NUMBER_3)  &kp LS(N5)
+&none      &none              &none              &kp RIGHT_BRACKET  &kp BACKSLASH   &none          &none      &kp SEMICOLON  &kp SQT           &kp LEFT_BRACKET  &kp JP_AMPERSAND  &kp JP_TILDE
+&kp LSHFT  &kp LCTRL          &kp LALT           &kp JP_LBRACE      &kp JP_RBRACE   &none          &none      &kp JP_YEN     &kp LS(NUMBER_4)  &kp LS(NUMBER_1)  &kp LS(SLASH)     &kp JP_UNDERSCORE
+&none      &kp LGUI           &none              &kp TAB            &kp DEL         &kp SPACE      &kp ENTER  &kp BSPC                                                             &kp ESC
             >;
         };
     };
